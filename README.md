@@ -1,12 +1,31 @@
-# React + Vite
+# MockHire-Frontend 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to MockHire-Frontend! ✨ This React application, built with Vite, is your personal AI-powered interview coach, designed to help job seekers ace their interviews with confidence. Get ready to practice, receive invaluable feedback, and build the skills needed to secure your dream role! 🤖
 
-Currently, two official plugins are available:
+Our core purpose is to democratize interview preparation by offering personalized, AI-driven mock interview simulations, real-time feedback, and detailed performance analytics, making top-tier interview coaching accessible to everyone.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Key Features
 
-## Expanding the ESLint configuration
+*   **🎙️ AI Voice Mock Interviews:** Experience realistic, conversational interviews conducted by an AI interviewer, dynamically generating questions and scenarios based on your selections.
+*   **🛠️ Personalized Interview Customization:** Tailor your mock interview by selecting job roles (e.g., Software Engineer, Marketing Manager), difficulty levels, and desired durations.
+*   **📄 Resume-Driven Questions:** Upload your PDF resume for a truly personalized experience. The AI analyzes your resume to create highly relevant and targeted interview questions.
+*   **📊 Detailed Performance Feedback:** Receive a comprehensive "Interview Analysis Results" page after each session, including an overall score, category-specific feedback, identified strengths, and crucial areas for improvement.
+*   **📝 Full Interview Transcripts:** Review complete transcripts of your mock interviews for in-depth self-analysis and learning.
+*   **🔒 Secure User Authentication:** Seamless sign-up and sign-in processes powered by Clerk, ensuring secure and protected access to your personalized dashboard and interview history.
+*   **🏠 User Dashboard:** A central hub for authenticated users to initiate new mock interviews, manage preferences, and access their interview preparation journey.
+*   **🌐 Comprehensive Information & Support:** Explore dedicated pages including an engaging landing page, "About Us" section, FAQ, and contact/feedback forms to ensure a complete user experience.
+*   **📚 Job Role Insights:** Access detailed information about various job roles, including required tech stacks and common interview types, to help you prepare effectively.
+*   **📱 Responsive & Modern UI:** Enjoy a clean, intuitive, and fully responsive user interface built with modern web technologies for a consistent experience across all devices.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+### Frontend
+*   **React:** A declarative, component-based JavaScript library for building user interfaces.
+*   **Vite:** A next-generation frontend tooling that provides an incredibly fast development experience.
+*   **Clerk:** For secure and streamlined user authentication and user management.
+*   **Vapi.ai:** Integrated via `@vapi-ai/web` for enabling AI voice-based conversational interviews.
+*   **Shadcn UI:** A collection of re-usable components for building beautiful UIs.
+*   **Tailwind CSS:** A utility-first CSS framework for rapidly building custom designs.
+
+### Backend
+*   *MockHire-Frontend interacts with a separate, robust AI-powered backend. Details for the backend are managed in its dedicated repository.*
